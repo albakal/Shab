@@ -1,0 +1,6 @@
+{
+  "name": "VYORA Cloud Storage",
+  "description": "Free self-hosted cloud media storage, resumable video uploader, direct CDN streaming, and API management console for the VYORA application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
